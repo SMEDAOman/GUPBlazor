@@ -1,0 +1,38 @@
+name: Accessibility barrier
+description: A component is hard or impossible to use with a keyboard, screen reader or other assistive technology.
+labels: ["accessibility"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      placeholder: GupTabs
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What is the barrier?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: at
+    attributes:
+      label: Assistive technology, browser and OS
+      placeholder: NVDA, Chrome, Windows 11
+    validations:
+      required: true
+  - type: input
+    id: wcag
+    attributes:
+      label: WCAG success criterion (if known)
+      placeholder: 2.1.1 Keyboard
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Text direction
+      options:
+        - LTR (English)
+        - RTL (Arabic)
+        - Both

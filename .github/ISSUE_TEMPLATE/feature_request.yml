@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a new component or an improvement to an existing one.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the component, parameter or behaviour you have in mind.
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Link to the gov.om design system (if it exists there)
+      placeholder: https://github.com/Gov-om/design-system/...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Alternatives or other details

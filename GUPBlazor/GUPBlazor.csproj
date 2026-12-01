@@ -13,6 +13,7 @@
     <RepositoryUrl>https://github.com/SMEDAOman/GUPBlazor</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageProjectUrl>https://github.com/SMEDAOman/GUPBlazor</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Description>A Blazor implementation of the GUP (Government Unified Platform) design system by the SMEs Development Authority (Oman). 66 native Blazor components with accessibility, RTL and Arabic localization support.</Description>
     <PackageTags>blazor;design-system;gup;gov-om;oman;components;ui;accessibility;rtl</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>

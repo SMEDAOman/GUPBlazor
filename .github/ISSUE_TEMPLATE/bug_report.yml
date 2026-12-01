@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in a component does not work as expected.
+labels: ["bug"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      placeholder: GupDropdownField
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: GUPBlazor version
+      placeholder: 0.3.4
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal Razor snippet if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: render-mode
+    attributes:
+      label: Render mode
+      options:
+        - Interactive Server
+        - Interactive WebAssembly
+        - Interactive Auto
+        - Static SSR
+        - Not sure
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Text direction
+      options:
+        - LTR (English)
+        - RTL (Arabic)
+        - Both
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome on Windows 11
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or other details
