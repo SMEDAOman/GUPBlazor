@@ -22,7 +22,7 @@ dotnet add package GUPBlazor
 
 **PackageReference** (add to your `.csproj`)
 ```xml
-<PackageReference Include="GUPBlazor" Version="0.3.3" />
+<PackageReference Include="GUPBlazor" Version="0.3.5" />
 ```
 
 Or browse the package directly at:  
@@ -246,6 +246,8 @@ URLs pin the files to one host, which is what the relative default avoids.
 - **WCAG 2.2 AA Compliance**: Semantic HTML, ARIA attributes, keyboard navigation, and screen-reader utilities (`GupScreenReaderText`, `GupSkipLink`).
 - **Right-to-Left (RTL) & Arabic**: All styles utilize CSS logical properties (`margin-inline`, `padding-inline`, `inset-inline-start`, etc.), rendering right-to-left automatically when `dir="rtl"` is set on `<html>` or any container.
 
+See the [accessibility statement](https://github.com/SMEDAOman/GUPBlazor/blob/main/ACCESSIBILITY.md) for supported environments and how to report a barrier.
+
 ---
 
 ## 🛠️ Project Initiation & Maintenance
@@ -259,9 +261,19 @@ Developed and maintained by the **SMEDA IT Development Team**, SMEs Development 
 ## 🤝 Contributing
 
 Contributions are welcome! You can contribute by:
-- Reporting bugs and requesting features in GitHub Issues
+- Reporting bugs and requesting features in [GitHub Issues](https://github.com/SMEDAOman/GUPBlazor/issues/new/choose)
 - Submitting pull requests adhering to the gov.om design guidelines
 - Enhancing documentation and accessibility test coverage
+
+Read the [contributing guide](https://github.com/SMEDAOman/GUPBlazor/blob/main/CONTRIBUTING.md) before opening a pull request. Everyone taking part is expected to follow the [Code of Conduct](https://github.com/SMEDAOman/GUPBlazor/blob/main/CODE_OF_CONDUCT.md).
+
+To report a security vulnerability, do not open a public issue; follow the [security policy](https://github.com/SMEDAOman/GUPBlazor/blob/main/SECURITY.md).
+
+---
+
+## 📄 License
+
+GUPBlazor is released under the [MIT License](https://github.com/SMEDAOman/GUPBlazor/blob/main/LICENSE).
 
 ---
 
